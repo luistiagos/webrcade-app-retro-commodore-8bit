@@ -6,7 +6,6 @@ import { CommodoreSettingsEditor } from './settings';
 
 import {
   CustomPauseScreen,
-  EditorScreen,
   GamepadWhiteImage,
   KeyboardWhiteImage,
   Commodore64Background,
@@ -16,6 +15,7 @@ import {
   SaveWhiteImage,
   SettingsAppWhiteImage,
   TEXT_IDS,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 export class EmulatorPauseScreen extends Component {
@@ -131,7 +131,7 @@ export class EmulatorPauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               {
